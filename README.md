@@ -1,5 +1,5 @@
 Sistem Informasi Pemesanan Makanan pada Restoran
-Proyek Kelompok Mata Kuliah Pemrograman Berorientasi Obyek (PBO) — UPH Medan
+Proyek Kelompok Mata Kuliah Pemrograman Berorientasi Obyek (PBO) - UPH Medan
 
 Anggota Kelompok:
 - Theresia Birgita Merseli
